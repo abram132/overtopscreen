@@ -1,0 +1,977 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Patio and Porch Screen Installation | OverTop Screen</title>
+  <meta name="google-site-verification" content="vDJk7jXLaPMT4ozzuXH72OnXXo7Bp1K5LVbbJvsRtFI" />
+<meta name="description" content="Upgrade your outdoor space with patio and porch screen installation. Strong materials, clean finishes, and a smooth process from quote to final install." />
+
+<style>
+  :root{
+    --bg:#0b1220;
+    --panel:#0f1b33;
+    --panel2:#0c162c;
+    --text:#0f172a;
+    --muted:#4b5563;
+    --light:#f7fafc;
+    --white:#ffffff;
+    --accent:#22c55e;
+    --accent2:#38bdf8;
+    --gold:#fbbf24;
+    --border:rgba(255,255,255,.10);
+    --shadow: 0 14px 40px rgba(2, 6, 23, .22);
+    --radius:18px;
+  }
+
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+    color: var(--text);
+    background: #f3f6fb;
+    line-height:1.75;
+  }
+
+  a{color:inherit;}
+  .wrap{max-width:1180px; margin:0 auto; padding:0 18px;}
+
+  /* HERO */
+  .hero{
+    background:
+      radial-gradient(1100px 520px at 20% 20%, rgba(56,189,248,.25), transparent 60%),
+      radial-gradient(900px 520px at 80% 10%, rgba(34,197,94,.22), transparent 55%),
+      radial-gradient(1000px 720px at 70% 80%, rgba(251,191,36,.16), transparent 60%),
+      linear-gradient(180deg, #061026 0%, #071635 60%, #071a3d 100%);
+    color: var(--white);
+    padding: 74px 0 56px;
+    position: relative;
+    overflow:hidden;
+  }
+
+  .hero:before{
+    content:"";
+    position:absolute;
+    inset:-2px;
+    background:
+      linear-gradient(45deg, rgba(255,255,255,.06) 1px, transparent 1px),
+      linear-gradient(-45deg, rgba(255,255,255,.04) 1px, transparent 1px);
+    background-size: 38px 38px;
+    opacity:.35;
+    pointer-events:none;
+  }
+
+  .topbar{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:14px;
+    padding: 14px 0 26px;
+    position:relative;
+    z-index:2;
+  }
+
+  .brand{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    font-weight:800;
+    letter-spacing:.2px;
+  }
+
+  .mark{
+    width:44px;
+    height:44px;
+    border-radius:14px;
+    background:
+      radial-gradient(circle at 30% 30%, rgba(56,189,248,.9), rgba(34,197,94,.65)),
+      linear-gradient(180deg, rgba(255,255,255,.25), rgba(255,255,255,0));
+    box-shadow: 0 12px 34px rgba(0,0,0,.25);
+  }
+
+  .nav{
+    display:flex;
+    gap:10px;
+    flex-wrap:wrap;
+    justify-content:flex-end;
+  }
+
+  .pill{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    padding:10px 12px;
+    border: 1px solid rgba(255,255,255,.14);
+    border-radius:999px;
+    background: rgba(255,255,255,.06);
+    text-decoration:none;
+    font-size:14px;
+    color: rgba(255,255,255,.92);
+  }
+
+  .hero-grid{
+    display:grid;
+    grid-template-columns: 1.15fr .85fr;
+    gap:28px;
+    align-items:stretch;
+    position:relative;
+    z-index:2;
+  }
+
+  .hero h1{
+    margin:0 0 14px;
+    font-size:46px;
+    line-height:1.15;
+    letter-spacing:-.6px;
+  }
+  .hero p{
+    margin:0 0 18px;
+    color: rgba(255,255,255,.88);
+    font-size:17px;
+    max-width: 62ch;
+  }
+
+  .cta-row{
+    display:flex;
+    gap:12px;
+    flex-wrap:wrap;
+    margin-top: 18px;
+  }
+
+  .btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    padding: 12px 16px;
+    border-radius: 12px;
+    text-decoration:none;
+    border:1px solid rgba(255,255,255,.16);
+    font-weight:700;
+    box-shadow: 0 10px 26px rgba(0,0,0,.18);
+  }
+
+  .btn.primary{
+    background: linear-gradient(90deg, rgba(34,197,94,1), rgba(56,189,248,1));
+    color:#051022;
+    border:none;
+  }
+
+  .btn.ghost{
+    background: rgba(255,255,255,.07);
+    color: rgba(255,255,255,.94);
+  }
+
+  .hero-card{
+    background: rgba(255,255,255,.06);
+    border: 1px solid rgba(255,255,255,.14);
+    border-radius: var(--radius);
+    padding: 18px;
+    box-shadow: var(--shadow);
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+    gap:14px;
+  }
+
+  .mini-grid{
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    gap:12px;
+  }
+
+  .mini{
+    border-radius: 16px;
+    border: 1px solid rgba(255,255,255,.14);
+    background: rgba(255,255,255,.05);
+    padding: 14px;
+  }
+
+  .mini strong{
+    display:block;
+    font-size:14px;
+    letter-spacing:.2px;
+    margin-bottom:6px;
+  }
+
+  .mini span{
+    font-size:13px;
+    color: rgba(255,255,255,.85);
+  }
+
+  .badge-row{
+    display:flex;
+    gap:10px;
+    flex-wrap:wrap;
+  }
+  .badge{
+    font-size:12px;
+    padding:8px 10px;
+    border-radius:999px;
+    background: rgba(255,255,255,.06);
+    border: 1px solid rgba(255,255,255,.14);
+    color: rgba(255,255,255,.9);
+  }
+
+  /* SECTIONS */
+  section{padding: 56px 0;}
+  .card{
+    background: var(--white);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    border: 1px solid rgba(2,6,23,.06);
+  }
+
+  .pad{padding: 26px;}
+  h2{
+    margin:0 0 14px;
+    font-size: 30px;
+    letter-spacing:-.3px;
+  }
+  .lead{color: var(--muted); margin: 0 0 18px; font-size: 16px;}
+  .grid{
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    gap:18px;
+  }
+
+  .feature{
+    background: #f7fbff;
+    border: 1px solid rgba(15,23,42,.08);
+    border-radius: 16px;
+    padding: 16px;
+  }
+  .feature h3{margin:0 0 8px; font-size:18px;}
+  .feature p{margin:0; color: var(--muted); font-size: 14px;}
+
+  .divider{
+    height:1px;
+    background: rgba(2,6,23,.08);
+    margin: 18px 0;
+  }
+
+  .two{
+    display:grid;
+    grid-template-columns: 1.1fr .9fr;
+    gap: 18px;
+    align-items: stretch;
+  }
+
+  .aside{
+    background: linear-gradient(180deg, #f7fbff 0%, #ffffff 100%);
+    border: 1px solid rgba(15,23,42,.08);
+    border-radius: var(--radius);
+    padding: 20px;
+  }
+  .aside h3{margin:0 0 10px; font-size:18px;}
+  .check{
+    list-style:none;
+    padding:0;
+    margin:0;
+  }
+  .check li{
+    display:flex;
+    gap:10px;
+    align-items:flex-start;
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(15,23,42,.08);
+    color: var(--muted);
+  }
+  .check li:last-child{border-bottom:none;}
+  .dot{
+    width:12px; height:12px; border-radius:4px;
+    background: linear-gradient(180deg, var(--accent), var(--accent2));
+    margin-top: 6px;
+    flex: 0 0 12px;
+  }
+
+  .service{
+    padding: 28px;
+    border-radius: var(--radius);
+    background: var(--white);
+    border: 1px solid rgba(2,6,23,.07);
+    box-shadow: var(--shadow);
+  }
+
+  .service h2{font-size: 28px;}
+  .service p{margin: 0 0 14px; color: #1f2937;}
+  .service a{
+    color: #0ea5e9;
+    font-weight: 800;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(14,165,233,.35);
+  }
+
+  .kpi{
+    display:grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap:12px;
+    margin-top: 14px;
+  }
+  .kpi .box{
+    background: #071635;
+    border-radius: 16px;
+    border: 1px solid rgba(255,255,255,.14);
+    padding: 14px;
+    color: rgba(255,255,255,.92);
+  }
+  .kpi .box strong{display:block; font-size:14px; margin-bottom: 6px;}
+  .kpi .box span{display:block; font-size:13px; color: rgba(255,255,255,.82);}
+
+  .why-grid{
+    display:grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap:14px;
+  }
+  .why{
+    background: #ffffff;
+    border: 1px solid rgba(2,6,23,.07);
+    border-radius: 18px;
+    padding: 16px;
+    box-shadow: var(--shadow);
+  }
+  .why strong{display:block; margin-bottom: 6px;}
+  .why p{margin:0; color: var(--muted); font-size: 14px;}
+
+  .loc-grid{
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+  }
+  .loc{
+    background: #ffffff;
+    border: 1px solid rgba(2,6,23,.07);
+    border-radius: 18px;
+    padding: 16px;
+    box-shadow: var(--shadow);
+  }
+  .loc a{
+    color:#0ea5e9;
+    font-weight: 900;
+    text-decoration:none;
+    border-bottom:1px solid rgba(14,165,233,.35);
+  }
+  .loc p{margin: 10px 0 0; color: var(--muted); font-size: 14px;}
+
+  .faq{
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+  }
+  details{
+    background:#ffffff;
+    border:1px solid rgba(2,6,23,.07);
+    border-radius: 18px;
+    padding: 14px 16px;
+    box-shadow: var(--shadow);
+  }
+  summary{
+    cursor:pointer;
+    font-weight: 900;
+  }
+  details p{
+    margin: 10px 0 0;
+    color: var(--muted);
+    font-size: 14px;
+  }
+
+  .cta{
+    background:
+      radial-gradient(900px 520px at 15% 20%, rgba(56,189,248,.18), transparent 60%),
+      radial-gradient(900px 520px at 85% 20%, rgba(34,197,94,.16), transparent 60%),
+      linear-gradient(180deg, #061026 0%, #071a3d 100%);
+    color: var(--white);
+    border-radius: 26px;
+    overflow:hidden;
+    border: 1px solid rgba(255,255,255,.12);
+    box-shadow: var(--shadow);
+  }
+  .cta .pad{padding: 32px;}
+  .cta h2{margin:0 0 10px; font-size: 32px;}
+  .cta p{margin:0 0 16px; color: rgba(255,255,255,.88);}
+  .cta .btn.primary{box-shadow:none;}
+
+  footer{
+    padding: 28px 0 40px;
+    color:#6b7280;
+    text-align:center;
+    font-size: 14px;
+  }
+
+  .map{
+    border-radius: 22px;
+    overflow:hidden;
+    border: 1px solid rgba(2,6,23,.08);
+    box-shadow: var(--shadow);
+    background: #ffffff;
+  }
+
+  @media (max-width: 980px){
+    .hero-grid{grid-template-columns: 1fr;}
+    .grid{grid-template-columns: 1fr;}
+    .two{grid-template-columns: 1fr;}
+    .why-grid{grid-template-columns: 1fr;}
+    .loc-grid{grid-template-columns: 1fr;}
+    .faq{grid-template-columns: 1fr;}
+    .kpi{grid-template-columns: 1fr;}
+    .hero h1{font-size:38px;}
+  }
+</style>
+</head>
+
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="topbar">
+      <div class="brand">
+        <div class="mark" aria-hidden="true"></div>
+        <div>OverTop Screen</div>
+      </div>
+      <nav class="nav" aria-label="Quick navigation">
+        <a class="pill" href="https://overtopscreen.com/">Homepage</a>
+        <a class="pill" href="https://overtopscreen.com/contact-us/">Contact</a>
+        <a class="pill" href="https://overtopscreen.com/gallery/">Gallery</a>
+        <a class="pill" href="https://overtopscreen.com/about-us/">About</a>
+      </nav>
+    </div>
+
+    <div class="hero-grid">
+      <div>
+        <h1>Patio and Porch Screens That Feel Like an Upgrade, Not a Patch</h1>
+        <p>
+          A good screen does not just block bugs. It changes how your outdoor space feels every day.
+          You get cleaner air flow, fewer insects, less debris, and a space that is easier to relax in.
+          This page focuses on two popular upgrades: patio screen installation and porch screen installation.
+          Both are designed to make your outdoor area more comfortable without taking away the open, outdoor vibe.
+        </p>
+        <p>
+          If you have ever tried to enjoy a quiet evening outside and ended up swatting mosquitoes, wiping pollen,
+          or dealing with a screen that sags and rattles, you already know why quality matters.
+          We focus on clean frames, tight screening, and details that hold up through real weather and daily use.
+        </p>
+
+        <div class="cta-row">
+          <a class="btn primary" href="https://overtopscreen.com/">Visit Our Homepage</a>
+          <a class="btn ghost" href="https://overtopscreen.com/contact-us/">Request a Quote</a>
+        </div>
+
+        <div class="badge-row" style="margin-top:16px;">
+          <span class="badge">Custom fit for your space</span>
+          <span class="badge">Built for Florida weather</span>
+          <span class="badge">Clean look, strong finish</span>
+          <span class="badge">Comfort focused planning</span>
+        </div>
+      </div>
+
+      <aside class="hero-card">
+        <div>
+          <div style="font-weight:900; font-size:16px; margin-bottom:10px;">What you can expect</div>
+          <div class="mini-grid">
+            <div class="mini">
+              <strong>Clear process</strong>
+              <span>Simple steps, honest guidance, and a clean finish.</span>
+            </div>
+            <div class="mini">
+              <strong>Better comfort</strong>
+              <span>Less bugs, less mess, more time outside.</span>
+            </div>
+            <div class="mini">
+              <strong>Stronger screens</strong>
+              <span>Tight mesh and stable framing that stays firm.</span>
+            </div>
+            <div class="mini">
+              <strong>Clean look</strong>
+              <span>Even lines, neat edges, and a polished result.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="kpi" aria-label="Highlights">
+          <div class="box">
+            <strong>Outdoor comfort</strong>
+            <span>Helps reduce insects and debris in daily use.</span>
+          </div>
+          <div class="box">
+            <strong>Smart fit</strong>
+            <span>Layout is planned for airflow, shade, and function.</span>
+          </div>
+          <div class="box">
+            <strong>Lasting value</strong>
+            <span>Improves how often you actually use the space.</span>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- ABOUT WEBSITE -->
+  <section>
+    <div class="wrap">
+      <div class="card pad">
+        <h2>About This Website</h2>
+        <p class="lead">
+          This site is built to help homeowners understand screen options clearly, without confusion.
+          If you are deciding between a patio screen and a porch screen, or you just want a better build than what you have now, you are in the right place.
+        </p>
+        <div class="two">
+          <div>
+            <p>
+              Most people start with one simple goal: enjoy the outdoor space more often. That sounds easy, but real life gets in the way.
+              Bugs show up at the worst times. Pollen builds up fast. Wind brings leaves and dust. Sunlight can make the area too hot to sit in.
+              A screen that is installed well can fix these problems without turning your outdoor space into a closed room.
+            </p>
+            <p>
+              We focus on simple, practical solutions. That means we look at how the space is used, what problems you want to solve,
+              and what type of screen makes the most sense for your layout. Some homeowners want maximum airflow.
+              Others want better shade and privacy. The best setup depends on your space, not on a one size fits all product.
+            </p>
+            <p>
+              You will see service details, common problems, and what a professional install should include.
+              The goal is to help you feel confident before you spend money. Good work is not only about tools.
+              It is also about planning, clean fitting, and choosing materials that hold up over time.
+            </p>
+          </div>
+
+          <div class="aside">
+            <h3>Common reasons people upgrade screens</h3>
+            <ul class="check">
+              <li><span class="dot"></span><span>Sagging mesh that looks loose and feels weak</span></li>
+              <li><span class="dot"></span><span>Frames that rattle, bend, or pull away at corners</span></li>
+              <li><span class="dot"></span><span>Gaps that let insects slip through</span></li>
+              <li><span class="dot"></span><span>Outdoor space is not used because it is uncomfortable</span></li>
+              <li><span class="dot"></span><span>Old materials that stain easily or look worn out</span></li>
+              <li><span class="dot"></span><span>Uneven lines that make the whole porch look messy</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="grid">
+          <div class="feature">
+            <h3>People first and straightforward</h3>
+            <p>We explain options in plain language so you can choose what fits your home, your budget, and your comfort goals.</p>
+          </div>
+          <div class="feature">
+            <h3>Focused on real outdoor use</h3>
+            <p>We plan for daily life. Wind, sun, moisture, and repeated use are considered, not ignored.</p>
+          </div>
+          <div class="feature">
+            <h3>Clean look matters</h3>
+            <p>Good screens should look intentional. We aim for straight lines, tight mesh, and tidy edges.</p>
+          </div>
+          <div class="feature">
+            <h3>Comfort is the main point</h3>
+            <p>A screen is only a win if it helps you enjoy the space more often. That is the real measure.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT SERVICES -->
+  <section>
+    <div class="wrap">
+      <div class="card pad">
+        <h2>About Our Services</h2>
+        <p class="lead">
+          Patio and porch screen installation looks simple from far away, but the details make the difference.
+          The right materials and the right fit help your screen feel strong, look clean, and stay that way.
+        </p>
+
+        <div class="two">
+          <div>
+            <p>
+              Many screen problems come from rushed installs. A screen might look fine for a few weeks, then it starts to sag.
+              Corners may loosen. Fasteners may pull. Small gaps appear, and insects find their way inside.
+              When that happens, homeowners often feel like they wasted money because the space still does not feel comfortable.
+            </p>
+            <p>
+              Our approach is built around long term comfort. We think about airflow, shade, and daily use.
+              We also think about what is realistic for the space. For example, if your patio gets strong afternoon sun,
+              we plan in a way that supports comfort and does not make the area feel like an oven.
+            </p>
+            <p>
+              We also pay attention to the finish. A screen should not look wavy or uneven.
+              Straight lines and tidy edges matter because your porch and patio are visible parts of the home.
+              The goal is a result that looks like it belongs, not something that looks like it was added in a hurry.
+            </p>
+          </div>
+
+          <div class="aside">
+            <h3>What a strong install includes</h3>
+            <ul class="check">
+              <li><span class="dot"></span><span>Accurate measuring and planning before cutting materials</span></li>
+              <li><span class="dot"></span><span>Stable framing that does not flex easily</span></li>
+              <li><span class="dot"></span><span>Tight mesh tension to reduce sagging</span></li>
+              <li><span class="dot"></span><span>Clean corners and neat seams</span></li>
+              <li><span class="dot"></span><span>Hardware choices that hold up outdoors</span></li>
+              <li><span class="dot"></span><span>A finish that looks balanced from every angle</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="grid">
+          <div class="feature">
+            <h3>Informational guidance</h3>
+            <p>We help you understand what you are buying and why it matters, so you can make a confident decision.</p>
+          </div>
+          <div class="feature">
+            <h3>Practical, not salesy</h3>
+            <p>We focus on solving comfort problems. If something is not a good fit, we say it clearly.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICE 1 -->
+  <section>
+    <div class="wrap">
+      <div class="service">
+        <h2>Patio Screen Installation</h2>
+
+        <p>
+          A patio should be the easiest place to relax. But for many homeowners, the patio becomes the place they avoid.
+          Mosquitoes show up fast. Pollen collects on furniture. Leaves and dust blow in, even when you clean often.
+          On top of that, harsh sunlight can make the area feel too hot to sit in for long.
+          A properly screened patio solves these problems while keeping the feeling of being outdoors.
+        </p>
+
+        <p>
+          Patio screening is not only about putting mesh on a frame. It is about creating a comfortable outdoor zone.
+          First, the layout matters. A patio can be open on one side, or surrounded by walls on two sides.
+          Some patios sit under a roof. Others have open beams. Each setup changes how the screen should be built.
+          We look at the structure, the openings, and how the space is used. If your patio is used for dining, we think about airflow.
+          If it is used for relaxing, we consider shade and visibility. If kids or pets use the space, we consider durability and safety.
+        </p>
+
+        <p>
+          A strong patio screen install starts with stable framing. Outdoor spaces face wind, rain, and frequent use.
+          If the frame flexes, the screen loosens. If corners are not supported correctly, the screen can pull away over time.
+          That is why the build quality matters. A clean, stable frame helps the mesh stay tight and keeps the finished look sharp.
+          It also reduces future maintenance. Many homeowners do not want a screen that needs adjustment every few months.
+          They want something that looks good and stays strong.
+        </p>
+
+        <p>
+          Here is a real life example that many homeowners relate to. Someone sets up patio furniture and a small rug.
+          Everything looks great in the morning. By evening, pollen and dust are already visible.
+          Then the bugs arrive and the patio lights attract even more. Suddenly the patio feels like work instead of comfort.
+          A patio screen helps prevent that cycle. You still get the outdoor feel, but with fewer annoyances.
+          The space stays cleaner, and you can actually enjoy it more often.
+        </p>
+
+        <p>
+          Patio screening can also help protect items you keep outside. Cushions stay cleaner.
+          Furniture lasts longer because it is not constantly covered in debris. The patio becomes easier to maintain.
+          Instead of deep cleaning every weekend, you do light cleaning and the space stays fresh.
+          For many homeowners, that time savings alone makes the upgrade feel worth it.
+        </p>
+
+        <p>
+          If you want to dive into the service details, you can read more here in a natural way:
+          <a href="https://overtopscreen.com/patio-screen-installation/">patio screen installation</a>.
+        </p>
+
+        <div class="divider"></div>
+
+        <div class="grid">
+          <div class="feature">
+            <h3>Best for</h3>
+            <p>Homeowners who want a cleaner patio, fewer bugs, better comfort, and less constant cleanup.</p>
+          </div>
+          <div class="feature">
+            <h3>What changes first</h3>
+            <p>You notice fewer insects, less debris on furniture, and the patio feels more usable day to day.</p>
+          </div>
+          <div class="feature">
+            <h3>What matters most</h3>
+            <p>Strong framing, tight mesh, and a layout planned for airflow and the way you use the space.</p>
+          </div>
+          <div class="feature">
+            <h3>Long term value</h3>
+            <p>More outdoor use, less cleaning stress, and a better looking patio that feels finished.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICE 2 -->
+  <section>
+    <div class="wrap">
+      <div class="service">
+        <h2>Porch Screen Installation</h2>
+
+        <p>
+          A porch is often the first place people see when they arrive at your home. It sets the tone.
+          But many porches are not used much because they feel uncomfortable.
+          Bugs gather near porch lights. Dust and leaves blow in. Some porches feel too exposed, so people do not relax there.
+          Porch screen installation is one of the simplest ways to turn a porch into a space you actually use.
+        </p>
+
+        <p>
+          A good screened porch should feel open, not boxed in. The goal is to keep the outdoor feel while adding protection.
+          That is why the design matters. We consider how the porch faces the sun, where wind usually hits, and how privacy should work.
+          Some families want a porch that stays bright and airy. Others want a calmer feel with more shade.
+          We help you choose a setup that matches the way you live.
+        </p>
+
+        <p>
+          Porch screens also have a “daily life” benefit that people do not think about at first.
+          Without screens, the porch becomes a catch zone for dirt, bugs, spider webs, and drifting leaves.
+          You can sweep it, but it comes back quickly. With screens, the porch stays cleaner and feels easier to maintain.
+          That is why many homeowners start using the porch more often after the upgrade.
+          It becomes a place for morning coffee, a quiet phone call, or an evening chat without constant interruptions.
+        </p>
+
+        <p>
+          The key is the fit. Poor fitting screens can look uneven or wavy, especially from the street.
+          Loose tension can create sagging, and that makes the porch look old even if the home is well kept.
+          We focus on straight lines, even screen tension, and a tidy finish.
+          The result should look like it belongs with the home, not like a temporary fix.
+        </p>
+
+        <p>
+          Here is another common real life situation. A family wants to open the front door for fresh air,
+          but they do not want bugs getting inside. They also want to keep packages on the porch without debris building up.
+          A screened porch helps with both. It creates a buffer zone that keeps air moving but reduces what comes in.
+          It also makes the porch feel like an extension of the home instead of an exposed area.
+        </p>
+
+        <p>
+          If your porch is already a favorite spot, a screen can make it better.
+          If your porch is ignored most of the year, this is often the upgrade that changes that.
+          For many homeowners, porch screening becomes one of the most used home improvements because it changes daily comfort.
+        </p>
+
+        <p>
+          You can read more about the service here:
+          <a href="https://overtopscreen.com/porch-screen-installation/">porch screen installation</a>.
+        </p>
+
+        <div class="divider"></div>
+
+        <div class="grid">
+          <div class="feature">
+            <h3>Best for</h3>
+            <p>Homeowners who want a porch that feels cleaner, calmer, and more comfortable for daily use.</p>
+          </div>
+          <div class="feature">
+            <h3>What changes first</h3>
+            <p>Fewer insects around porch lights, less debris, and the porch feels more inviting right away.</p>
+          </div>
+          <div class="feature">
+            <h3>What matters most</h3>
+            <p>Even screen tension, straight framing, and a finish that looks clean from the street and inside.</p>
+          </div>
+          <div class="feature">
+            <h3>Long term value</h3>
+            <p>More usable space for relaxing, plus a porch that looks finished and easier to maintain.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY WE BEST -->
+  <section>
+    <div class="wrap">
+      <div class="card pad">
+        <h2>Why We Are a Better Choice for Screen Installation</h2>
+        <p class="lead">
+          Homeowners usually want the same things: a screen that looks clean, stays tight, and helps them enjoy the space more often.
+          Here is what we focus on so the final result feels worth it.
+        </p>
+
+        <div class="why-grid">
+          <div class="why">
+            <strong>We plan for comfort</strong>
+            <p>We think about airflow, sun exposure, and daily use so the space feels good, not just finished.</p>
+          </div>
+          <div class="why">
+            <strong>Clean lines matter</strong>
+            <p>We focus on straight framing, even tension, and tidy edges because details change the whole look.</p>
+          </div>
+          <div class="why">
+            <strong>Strong materials and fit</strong>
+            <p>Outdoor materials must handle real weather. We aim for strength, stability, and a lasting result.</p>
+          </div>
+          <div class="why">
+            <strong>Clear communication</strong>
+            <p>We keep the process simple. You understand what is happening and what to expect at each step.</p>
+          </div>
+          <div class="why">
+            <strong>Work that respects your home</strong>
+            <p>We treat your space carefully. Clean work habits and a neat finish are part of professional service.</p>
+          </div>
+          <div class="why">
+            <strong>Solutions, not pressure</strong>
+            <p>We help you choose what fits. The goal is a smart decision, not a rushed one.</p>
+          </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="two">
+          <div>
+            <h3 style="margin:0 0 10px; font-size:20px;">A simple 3 step process</h3>
+            <p style="margin:0 0 12px; color:var(--muted);">
+              Most homeowners prefer a process that is easy to follow. Here is how projects usually move forward.
+            </p>
+            <ul class="check">
+              <li><span class="dot"></span><span><strong>Step 1:</strong> We review your space and the problems you want to solve.</span></li>
+              <li><span class="dot"></span><span><strong>Step 2:</strong> We plan the right screen setup and confirm the fit and finish.</span></li>
+              <li><span class="dot"></span><span><strong>Step 3:</strong> Installation is completed with clean details and a final check.</span></li>
+            </ul>
+          </div>
+
+          <div class="aside">
+            <h3>Quick tips before you choose a contractor</h3>
+            <ul class="check">
+              <li><span class="dot"></span><span>Ask how they prevent screen sagging over time</span></li>
+              <li><span class="dot"></span><span>Look for clean corners and straight frame lines</span></li>
+              <li><span class="dot"></span><span>Make sure they explain airflow and layout, not only materials</span></li>
+              <li><span class="dot"></span><span>Confirm what is included so there are no surprises</span></li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- LOCATIONS -->
+  <section>
+    <div class="wrap">
+      <div class="card pad">
+        <h2>Our Service Areas</h2>
+        <p class="lead">
+          We serve multiple Florida areas and help homeowners improve outdoor comfort with patio and porch screens.
+          Click a city to view the local page.
+        </p>
+
+        <div class="loc-grid">
+          <div class="loc">
+            <a href="https://overtopscreen.com/venice-fl/">Venice, FL</a>
+            <p>Patio and porch screening that helps keep outdoor areas cleaner and more comfortable for everyday use.</p>
+          </div>
+          <div class="loc">
+            <a href="https://overtopscreen.com/st-petersburg-fl/">St. Petersburg, FL</a>
+            <p>Screen installations designed for real weather conditions with a clean finish that fits your home.</p>
+          </div>
+          <div class="loc">
+            <a href="https://overtopscreen.com/sarasota-fl/">Sarasota, FL</a>
+            <p>Comfort focused screening that supports airflow, reduces insects, and makes outdoor time easier.</p>
+          </div>
+          <div class="loc">
+            <a href="https://overtopscreen.com/palmetto-fl/">Palmetto, FL</a>
+            <p>Reliable screening upgrades for patios and porches, built for a strong fit and long term use.</p>
+          </div>
+          <div class="loc">
+            <strong>Nearby Service Areas</strong>
+            <p>We also support surrounding communities with the same care and quality. If you do not see your city, reach out and ask.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- MAP -->
+  <section>
+    <div class="wrap">
+      <div class="map">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3129.0193693129095!2d-82.62084!3d27.495525699999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88c3171dfb2bbfc7%3A0xed60df2b9085c141!2s6313%20Manatee%20Ave%20W%2C%20Bradenton%2C%20FL%2034209%2C%20USA!5e1!3m2!1sen!2s!4v1766990430175!5m2!1sen!2s"
+          width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section>
+    <div class="wrap">
+      <div class="card pad">
+        <h2>FAQ</h2>
+        <p class="lead">
+          These are common questions homeowners ask before choosing a patio or porch screen install.
+        </p>
+
+        <div class="faq">
+          <details>
+            <summary>How long does screen installation usually take?</summary>
+            <p>
+              The timeline depends on the size of the area and the structure. Smaller projects can be completed faster,
+              while larger patios or complex porch layouts can take longer. The main goal is a clean fit, not a rushed job.
+            </p>
+          </details>
+
+          <details>
+            <summary>Will a screen block airflow?</summary>
+            <p>
+              A screen is designed to allow airflow while reducing insects and debris. The layout and screen type matter.
+              That is why we look at how the space is used and how wind moves through the area.
+            </p>
+          </details>
+
+          <details>
+            <summary>Can you match the look of my home?</summary>
+            <p>
+              Yes, the finished look matters. We focus on straight lines, clean edges, and a neat appearance that feels like it belongs.
+              A good screen upgrade should look intentional and balanced.
+            </p>
+          </details>
+
+          <details>
+            <summary>What causes screens to sag?</summary>
+            <p>
+              Sagging often comes from poor tension, weak framing, or rushed installation. Tight mesh and stable framing help prevent this.
+              Quality details make a big difference over time.
+            </p>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <div class="pad">
+          <h2>Ready to Enjoy Your Outdoor Space More Often?</h2>
+          <p>
+            If your patio or porch is not comfortable, the fix does not need to be complicated.
+            A well built screen upgrade can reduce bugs, cut down on mess, and make the space feel calmer.
+            Reach out today and let’s talk about the best setup for your home.
+          </p>
+          <div class="cta-row">
+            <a class="btn primary" href="https://overtopscreen.com/contact-us/">Get a Quote</a>
+            <a class="btn ghost" href="https://overtopscreen.com/">Homepage</a>
+          </div>
+          <p style="margin-top:16px; color: rgba(255,255,255,.85); font-size:14px;">
+            Want inspiration first? You can also explore the gallery and see how different screen styles look on real homes.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>© 2026 All rights reserved</div>
+  </div>
+</footer>
+
+</body>
+</html>
